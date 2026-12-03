@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+.env
+.venv/
+env/
+venv/
+
+# Build artifacts
+build/
+dist/
+docking/dist/
+docking/PyVina.egg-info/
+
+# Notebooks
+
+# Training outputs and model weights
+lightning_logs/
+*.pt
+*.pth
+*.tfevents*
+
+# Runtime outputs
+energy_output/
+result/
+examples/infer/
+examples/tmp_beta/
+
+# OS/editor files
+.DS_Store
+*.swp
